@@ -1,0 +1,12 @@
+# Virtual Environment
+ai310/
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Secrets
+.env
